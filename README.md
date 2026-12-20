@@ -1,5 +1,5 @@
 # Installing And Running Aoe4ReplayAnalyzer 
-- Download [Aoe4ReplayAnalyzer_1.0.1.msi](https://github.com/exoque/aoe4replayanalyzer/releases/download/v1.0.1/Aoe4ReplayAnalyzer-1.0.1.msi)
+- Download [Aoe4ReplayAnalyzer-1.0.2.msi](https://github.com/exoque/aoe4replayanalyzer/releases/download/v1.0.2/Aoe4ReplayAnalyzer-1.0.2.msi)
 - There is now an installer, just install the app by double clicking the downloaded file.
 - Open the app and load the latest replay.
 
